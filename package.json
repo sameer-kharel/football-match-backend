@@ -19,7 +19,7 @@
     "smoke": "tsx scripts/smoke.ts"
   },
   "dependencies": {
-    "@upstash/redis": "^1.39.0",
+    "@upstash/redis": "^1.41.1",
     "hono": "^4.13.13",
     "zod": "^4.6.7"
   },
